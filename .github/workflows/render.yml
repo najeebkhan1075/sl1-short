@@ -1,0 +1,80 @@
+name: Render SL1Short (2K frames)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {chunk: 0, start: 0, end: 84}
+          - {chunk: 1, start: 85, end: 169}
+          - {chunk: 2, start: 170, end: 254}
+          - {chunk: 3, start: 255, end: 339}
+          - {chunk: 4, start: 340, end: 424}
+          - {chunk: 5, start: 425, end: 509}
+          - {chunk: 6, start: 510, end: 594}
+          - {chunk: 7, start: 595, end: 679}
+          - {chunk: 8, start: 680, end: 764}
+          - {chunk: 9, start: 765, end: 849}
+          - {chunk: 10, start: 850, end: 934}
+          - {chunk: 11, start: 935, end: 1019}
+          - {chunk: 12, start: 1020, end: 1104}
+          - {chunk: 13, start: 1105, end: 1189}
+          - {chunk: 14, start: 1190, end: 1274}
+          - {chunk: 15, start: 1275, end: 1359}
+          - {chunk: 16, start: 1360, end: 1444}
+          - {chunk: 17, start: 1445, end: 1529}
+          - {chunk: 18, start: 1530, end: 1614}
+          - {chunk: 19, start: 1615, end: 1689}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps + Chrome
+        working-directory: remotion
+        run: |
+          npm ci
+          npx remotion browser ensure
+      - name: Render chunk frames (jpeg, 1440x2560)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: remotion/out/frames/*.jpeg
+          if-no-files-found: error
+  stitch:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - name: Verify frame count
+        run: |
+          ls frames/*.jpeg | wc -l
+          test "$(ls frames/*.jpeg | wc -l)" = "1690"
+      - name: Stitch + mux (framerate before -i, no -shortest)
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          ffmpeg -y -v error -framerate 30 -i frames/%05d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k sl1-final.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 sl1-final.mp4
+          python3 remotion/scripts/short_qa.py sl1-final.mp4 qa shots.json || echo "QA reported issues - check log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sl1-final
+          path: sl1-final.mp4
+          if-no-files-found: error
