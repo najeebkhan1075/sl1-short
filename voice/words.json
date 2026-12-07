@@ -1,0 +1,982 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.183
+ },
+ {
+  "word": "rod,",
+  "start": 0.223,
+  "end": 0.452
+ },
+ {
+  "word": "pulled",
+  "start": 0.492,
+  "end": 0.812
+ },
+ {
+  "word": "a",
+  "start": 0.852,
+  "end": 0.943
+ },
+ {
+  "word": "little",
+  "start": 0.983,
+  "end": 1.303
+ },
+ {
+  "word": "too",
+  "start": 1.343,
+  "end": 1.526
+ },
+ {
+  "word": "far,",
+  "start": 1.566,
+  "end": 1.795
+ },
+ {
+  "word": "blew",
+  "start": 1.835,
+  "end": 2.063
+ },
+ {
+  "word": "the",
+  "start": 2.103,
+  "end": 2.286
+ },
+ {
+  "word": "lid",
+  "start": 2.326,
+  "end": 2.509
+ },
+ {
+  "word": "off",
+  "start": 2.549,
+  "end": 2.732
+ },
+ {
+  "word": "a",
+  "start": 2.772,
+  "end": 2.864
+ },
+ {
+  "word": "reactor.",
+  "start": 2.904,
+  "end": 3.315
+ },
+ {
+  "word": "In",
+  "start": 3.315,
+  "end": 3.463
+ },
+ {
+  "word": "nineteen",
+  "start": 3.503,
+  "end": 3.948
+ },
+ {
+  "word": "sixty-one,",
+  "start": 3.988,
+  "end": 4.532
+ },
+ {
+  "word": "in",
+  "start": 4.572,
+  "end": 4.72
+ },
+ {
+  "word": "Idaho's",
+  "start": 4.76,
+  "end": 5.155
+ },
+ {
+  "word": "empty",
+  "start": 5.195,
+  "end": 5.492
+ },
+ {
+  "word": "desert,",
+  "start": 5.532,
+  "end": 5.927
+ },
+ {
+  "word": "the",
+  "start": 5.967,
+  "end": 6.165
+ },
+ {
+  "word": "Army",
+  "start": 6.205,
+  "end": 6.452
+ },
+ {
+  "word": "tested",
+  "start": 6.492,
+  "end": 6.838
+ },
+ {
+  "word": "a",
+  "start": 6.878,
+  "end": 6.977
+ },
+ {
+  "word": "tiny",
+  "start": 7.017,
+  "end": 7.264
+ },
+ {
+  "word": "reactor",
+  "start": 7.304,
+  "end": 7.699
+ },
+ {
+  "word": "called",
+  "start": 7.739,
+  "end": 8.085
+ },
+ {
+  "word": "S",
+  "start": 8.125,
+  "end": 8.224
+ },
+ {
+  "word": "L",
+  "start": 8.264,
+  "end": 8.363
+ },
+ {
+  "word": "one.",
+  "start": 8.403,
+  "end": 8.65
+ },
+ {
+  "word": "It",
+  "start": 8.65,
+  "end": 8.773
+ },
+ {
+  "word": "was",
+  "start": 8.813,
+  "end": 8.976
+ },
+ {
+  "word": "meant",
+  "start": 9.016,
+  "end": 9.262
+ },
+ {
+  "word": "to",
+  "start": 9.302,
+  "end": 9.425
+ },
+ {
+  "word": "power",
+  "start": 9.465,
+  "end": 9.711
+ },
+ {
+  "word": "radar",
+  "start": 9.751,
+  "end": 9.997
+ },
+ {
+  "word": "stations",
+  "start": 10.037,
+  "end": 10.405
+ },
+ {
+  "word": "in",
+  "start": 10.445,
+  "end": 10.568
+ },
+ {
+  "word": "the",
+  "start": 10.608,
+  "end": 10.772
+ },
+ {
+  "word": "frozen",
+  "start": 10.812,
+  "end": 11.099
+ },
+ {
+  "word": "Arctic,",
+  "start": 11.139,
+  "end": 11.467
+ },
+ {
+  "word": "where",
+  "start": 11.507,
+  "end": 11.752
+ },
+ {
+  "word": "fuel",
+  "start": 11.792,
+  "end": 11.997
+ },
+ {
+  "word": "was",
+  "start": 12.037,
+  "end": 12.201
+ },
+ {
+  "word": "hard",
+  "start": 12.241,
+  "end": 12.446
+ },
+ {
+  "word": "to",
+  "start": 12.486,
+  "end": 12.609
+ },
+ {
+  "word": "deliver.",
+  "start": 12.649,
+  "end": 13.017
+ },
+ {
+  "word": "After",
+  "start": 13.017,
+  "end": 13.302
+ },
+ {
+  "word": "a",
+  "start": 13.342,
+  "end": 13.437
+ },
+ {
+  "word": "holiday",
+  "start": 13.477,
+  "end": 13.858
+ },
+ {
+  "word": "shutdown,",
+  "start": 13.898,
+  "end": 14.373
+ },
+ {
+  "word": "three",
+  "start": 14.413,
+  "end": 14.698
+ },
+ {
+  "word": "operators",
+  "start": 14.738,
+  "end": 15.213
+ },
+ {
+  "word": "came",
+  "start": 15.253,
+  "end": 15.491
+ },
+ {
+  "word": "back",
+  "start": 15.531,
+  "end": 15.768
+ },
+ {
+  "word": "to",
+  "start": 15.808,
+  "end": 15.951
+ },
+ {
+  "word": "reconnect",
+  "start": 15.991,
+  "end": 16.466
+ },
+ {
+  "word": "its",
+  "start": 16.506,
+  "end": 16.696
+ },
+ {
+  "word": "control",
+  "start": 16.736,
+  "end": 17.117
+ },
+ {
+  "word": "rods.",
+  "start": 17.157,
+  "end": 17.442
+ },
+ {
+  "word": "Those",
+  "start": 17.442,
+  "end": 17.673
+ },
+ {
+  "word": "rods",
+  "start": 17.713,
+  "end": 17.906
+ },
+ {
+  "word": "worked",
+  "start": 17.946,
+  "end": 18.216
+ },
+ {
+  "word": "like",
+  "start": 18.256,
+  "end": 18.449
+ },
+ {
+  "word": "brakes,",
+  "start": 18.489,
+  "end": 18.798
+ },
+ {
+  "word": "soaking",
+  "start": 18.838,
+  "end": 19.147
+ },
+ {
+  "word": "up",
+  "start": 19.187,
+  "end": 19.302
+ },
+ {
+  "word": "the",
+  "start": 19.342,
+  "end": 19.497
+ },
+ {
+  "word": "reaction",
+  "start": 19.537,
+  "end": 19.884
+ },
+ {
+  "word": "to",
+  "start": 19.924,
+  "end": 20.04
+ },
+ {
+  "word": "keep",
+  "start": 20.08,
+  "end": 20.273
+ },
+ {
+  "word": "it",
+  "start": 20.313,
+  "end": 20.429
+ },
+ {
+  "word": "calm.",
+  "start": 20.469,
+  "end": 20.7
+ },
+ {
+  "word": "But",
+  "start": 20.7,
+  "end": 20.885
+ },
+ {
+  "word": "one",
+  "start": 20.925,
+  "end": 21.109
+ },
+ {
+  "word": "central",
+  "start": 21.149,
+  "end": 21.518
+ },
+ {
+  "word": "rod",
+  "start": 21.558,
+  "end": 21.743
+ },
+ {
+  "word": "held",
+  "start": 21.783,
+  "end": 22.013
+ },
+ {
+  "word": "far",
+  "start": 22.053,
+  "end": 22.238
+ },
+ {
+  "word": "more",
+  "start": 22.278,
+  "end": 22.509
+ },
+ {
+  "word": "braking",
+  "start": 22.549,
+  "end": 22.918
+ },
+ {
+  "word": "power",
+  "start": 22.958,
+  "end": 23.235
+ },
+ {
+  "word": "than",
+  "start": 23.275,
+  "end": 23.505
+ },
+ {
+  "word": "any",
+  "start": 23.545,
+  "end": 23.73
+ },
+ {
+  "word": "single",
+  "start": 23.77,
+  "end": 24.093
+ },
+ {
+  "word": "rod",
+  "start": 24.133,
+  "end": 24.317
+ },
+ {
+  "word": "should.",
+  "start": 24.357,
+  "end": 24.726
+ },
+ {
+  "word": "It",
+  "start": 24.726,
+  "end": 24.87
+ },
+ {
+  "word": "only",
+  "start": 24.91,
+  "end": 25.149
+ },
+ {
+  "word": "needed",
+  "start": 25.189,
+  "end": 25.524
+ },
+ {
+  "word": "lifting",
+  "start": 25.564,
+  "end": 25.946
+ },
+ {
+  "word": "four",
+  "start": 25.986,
+  "end": 26.225
+ },
+ {
+  "word": "inches.",
+  "start": 26.265,
+  "end": 26.648
+ },
+ {
+  "word": "That",
+  "start": 26.648,
+  "end": 26.935
+ },
+ {
+  "word": "night,",
+  "start": 26.975,
+  "end": 27.376
+ },
+ {
+  "word": "it",
+  "start": 27.416,
+  "end": 27.588
+ },
+ {
+  "word": "rose",
+  "start": 27.628,
+  "end": 27.914
+ },
+ {
+  "word": "about",
+  "start": 27.954,
+  "end": 28.298
+ },
+ {
+  "word": "twenty.",
+  "start": 28.338,
+  "end": 28.797
+ },
+ {
+  "word": "In",
+  "start": 28.797,
+  "end": 28.933
+ },
+ {
+  "word": "milliseconds,",
+  "start": 28.973,
+  "end": 29.609
+ },
+ {
+  "word": "the",
+  "start": 29.649,
+  "end": 29.83
+ },
+ {
+  "word": "core",
+  "start": 29.87,
+  "end": 30.097
+ },
+ {
+  "word": "surged,",
+  "start": 30.137,
+  "end": 30.5
+ },
+ {
+  "word": "and",
+  "start": 30.54,
+  "end": 30.722
+ },
+ {
+  "word": "its",
+  "start": 30.762,
+  "end": 30.943
+ },
+ {
+  "word": "water",
+  "start": 30.983,
+  "end": 31.255
+ },
+ {
+  "word": "flashed",
+  "start": 31.295,
+  "end": 31.658
+ },
+ {
+  "word": "into",
+  "start": 31.698,
+  "end": 31.925
+ },
+ {
+  "word": "steam.",
+  "start": 31.965,
+  "end": 32.283
+ },
+ {
+  "word": "Luckily,",
+  "start": 32.283,
+  "end": 32.679
+ },
+ {
+  "word": "the",
+  "start": 32.719,
+  "end": 32.895
+ },
+ {
+  "word": "desert",
+  "start": 32.935,
+  "end": 33.243
+ },
+ {
+  "word": "around",
+  "start": 33.283,
+  "end": 33.591
+ },
+ {
+  "word": "it",
+  "start": 33.631,
+  "end": 33.763
+ },
+ {
+  "word": "was",
+  "start": 33.803,
+  "end": 33.98
+ },
+ {
+  "word": "almost",
+  "start": 34.02,
+  "end": 34.328
+ },
+ {
+  "word": "completely",
+  "start": 34.368,
+  "end": 34.852
+ },
+ {
+  "word": "empty.",
+  "start": 34.892,
+  "end": 35.2
+ },
+ {
+  "word": "Unluckily,",
+  "start": 35.2,
+  "end": 35.824
+ },
+ {
+  "word": "the",
+  "start": 35.864,
+  "end": 36.091
+ },
+ {
+  "word": "three",
+  "start": 36.131,
+  "end": 36.471
+ },
+ {
+  "word": "men",
+  "start": 36.511,
+  "end": 36.738
+ },
+ {
+  "word": "inside",
+  "start": 36.778,
+  "end": 37.175
+ },
+ {
+  "word": "never",
+  "start": 37.215,
+  "end": 37.555
+ },
+ {
+  "word": "came",
+  "start": 37.595,
+  "end": 37.879
+ },
+ {
+  "word": "home.",
+  "start": 37.919,
+  "end": 38.259
+ },
+ {
+  "word": "Think",
+  "start": 38.259,
+  "end": 38.54
+ },
+ {
+  "word": "of",
+  "start": 38.58,
+  "end": 38.72
+ },
+ {
+  "word": "a",
+  "start": 38.76,
+  "end": 38.853
+ },
+ {
+  "word": "pressure",
+  "start": 38.893,
+  "end": 39.314
+ },
+ {
+  "word": "cooker",
+  "start": 39.354,
+  "end": 39.681
+ },
+ {
+  "word": "whose",
+  "start": 39.721,
+  "end": 40.001
+ },
+ {
+  "word": "one",
+  "start": 40.041,
+  "end": 40.228
+ },
+ {
+  "word": "safety",
+  "start": 40.268,
+  "end": 40.595
+ },
+ {
+  "word": "plug",
+  "start": 40.635,
+  "end": 40.869
+ },
+ {
+  "word": "is",
+  "start": 40.909,
+  "end": 41.049
+ },
+ {
+  "word": "also",
+  "start": 41.089,
+  "end": 41.323
+ },
+ {
+  "word": "its",
+  "start": 41.363,
+  "end": 41.55
+ },
+ {
+  "word": "only",
+  "start": 41.59,
+  "end": 41.824
+ },
+ {
+  "word": "lid",
+  "start": 41.864,
+  "end": 42.05
+ },
+ {
+  "word": "lock.",
+  "start": 42.09,
+  "end": 42.371
+ },
+ {
+  "word": "Pull",
+  "start": 42.371,
+  "end": 42.568
+ },
+ {
+  "word": "that",
+  "start": 42.608,
+  "end": 42.804
+ },
+ {
+  "word": "plug",
+  "start": 42.844,
+  "end": 43.041
+ },
+ {
+  "word": "too",
+  "start": 43.081,
+  "end": 43.238
+ },
+ {
+  "word": "far,",
+  "start": 43.278,
+  "end": 43.475
+ },
+ {
+  "word": "and",
+  "start": 43.515,
+  "end": 43.672
+ },
+ {
+  "word": "the",
+  "start": 43.712,
+  "end": 43.87
+ },
+ {
+  "word": "steam",
+  "start": 43.91,
+  "end": 44.146
+ },
+ {
+  "word": "does",
+  "start": 44.186,
+  "end": 44.382
+ },
+ {
+  "word": "the",
+  "start": 44.422,
+  "end": 44.58
+ },
+ {
+  "word": "rest,",
+  "start": 44.62,
+  "end": 44.856
+ },
+ {
+  "word": "all",
+  "start": 44.896,
+  "end": 45.053
+ },
+ {
+  "word": "at",
+  "start": 45.093,
+  "end": 45.211
+ },
+ {
+  "word": "once.",
+  "start": 45.251,
+  "end": 45.487
+ },
+ {
+  "word": "Afterwards,",
+  "start": 45.487,
+  "end": 46.061
+ },
+ {
+  "word": "designers",
+  "start": 46.101,
+  "end": 46.58
+ },
+ {
+  "word": "made",
+  "start": 46.62,
+  "end": 46.859
+ },
+ {
+  "word": "a",
+  "start": 46.899,
+  "end": 46.995
+ },
+ {
+  "word": "hard",
+  "start": 47.035,
+  "end": 47.274
+ },
+ {
+  "word": "rule:",
+  "start": 47.314,
+  "end": 47.602
+ },
+ {
+  "word": "no",
+  "start": 47.642,
+  "end": 47.785
+ },
+ {
+  "word": "single",
+  "start": 47.825,
+  "end": 48.16
+ },
+ {
+  "word": "rod",
+  "start": 48.2,
+  "end": 48.392
+ },
+ {
+  "word": "can",
+  "start": 48.432,
+  "end": 48.623
+ },
+ {
+  "word": "ever",
+  "start": 48.663,
+  "end": 48.903
+ },
+ {
+  "word": "do",
+  "start": 48.943,
+  "end": 49.086
+ },
+ {
+  "word": "that",
+  "start": 49.126,
+  "end": 49.366
+ },
+ {
+  "word": "again.",
+  "start": 49.406,
+  "end": 49.741
+ },
+ {
+  "word": "The",
+  "start": 49.741,
+  "end": 49.908
+ },
+ {
+  "word": "ruined",
+  "start": 49.948,
+  "end": 50.242
+ },
+ {
+  "word": "reactor",
+  "start": 50.282,
+  "end": 50.617
+ },
+ {
+  "word": "was",
+  "start": 50.657,
+  "end": 50.825
+ },
+ {
+  "word": "buried",
+  "start": 50.865,
+  "end": 51.158
+ },
+ {
+  "word": "in",
+  "start": 51.198,
+  "end": 51.324
+ },
+ {
+  "word": "the",
+  "start": 51.364,
+  "end": 51.532
+ },
+ {
+  "word": "desert",
+  "start": 51.572,
+  "end": 51.865
+ },
+ {
+  "word": "it",
+  "start": 51.905,
+  "end": 52.031
+ },
+ {
+  "word": "was",
+  "start": 52.071,
+  "end": 52.238
+ },
+ {
+  "word": "meant",
+  "start": 52.278,
+  "end": 52.53
+ },
+ {
+  "word": "to",
+  "start": 52.57,
+  "end": 52.696
+ },
+ {
+  "word": "protect.",
+  "start": 52.736,
+  "end": 53.113
+ },
+ {
+  "word": "And",
+  "start": 53.113,
+  "end": 53.261
+ },
+ {
+  "word": "today,",
+  "start": 53.301,
+  "end": 53.562
+ },
+ {
+  "word": "a",
+  "start": 53.602,
+  "end": 53.676
+ },
+ {
+  "word": "quiet",
+  "start": 53.716,
+  "end": 53.939
+ },
+ {
+  "word": "plaque",
+  "start": 53.979,
+  "end": 54.239
+ },
+ {
+  "word": "remembers",
+  "start": 54.279,
+  "end": 54.651
+ },
+ {
+  "word": "the",
+  "start": 54.691,
+  "end": 54.839
+ },
+ {
+  "word": "three",
+  "start": 54.879,
+  "end": 55.102
+ },
+ {
+  "word": "men",
+  "start": 55.142,
+  "end": 55.291
+ },
+ {
+  "word": "who",
+  "start": 55.331,
+  "end": 55.479
+ },
+ {
+  "word": "taught",
+  "start": 55.519,
+  "end": 55.78
+ },
+ {
+  "word": "that",
+  "start": 55.82,
+  "end": 56.005
+ },
+ {
+  "word": "lesson.",
+  "start": 56.045,
+  "end": 56.343
+ }
+]

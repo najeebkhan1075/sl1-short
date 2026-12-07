@@ -1,0 +1,119 @@
+{
+ "full_duration": 56.342708,
+ "sentence_sum_raw": 58.698207000000004,
+ "scale": 0.9598710229769029,
+ "sentences": [
+  {
+   "sentence": "One rod, pulled a little too far, blew the lid off a reactor.",
+   "start": 0.0,
+   "end": 3.315,
+   "duration": 3.315,
+   "words": 13
+  },
+  {
+   "sentence": "In nineteen sixty-one, in Idaho's empty desert, the Army tested a tiny reactor called S L one.",
+   "start": 3.315,
+   "end": 8.65,
+   "duration": 5.335,
+   "words": 17
+  },
+  {
+   "sentence": "It was meant to power radar stations in the frozen Arctic, where fuel was hard to deliver.",
+   "start": 8.65,
+   "end": 13.017,
+   "duration": 4.368,
+   "words": 17
+  },
+  {
+   "sentence": "After a holiday shutdown, three operators came back to reconnect its control rods.",
+   "start": 13.017,
+   "end": 17.442,
+   "duration": 4.424,
+   "words": 13
+  },
+  {
+   "sentence": "Those rods worked like brakes, soaking up the reaction to keep it calm.",
+   "start": 17.442,
+   "end": 20.7,
+   "duration": 3.258,
+   "words": 13
+  },
+  {
+   "sentence": "But one central rod held far more braking power than any single rod should.",
+   "start": 20.7,
+   "end": 24.726,
+   "duration": 4.026,
+   "words": 14
+  },
+  {
+   "sentence": "It only needed lifting four inches.",
+   "start": 24.726,
+   "end": 26.648,
+   "duration": 1.922,
+   "words": 6
+  },
+  {
+   "sentence": "That night, it rose about twenty.",
+   "start": 26.648,
+   "end": 28.797,
+   "duration": 2.149,
+   "words": 6
+  },
+  {
+   "sentence": "In milliseconds, the core surged, and its water flashed into steam.",
+   "start": 28.797,
+   "end": 32.283,
+   "duration": 3.486,
+   "words": 11
+  },
+  {
+   "sentence": "Luckily, the desert around it was almost completely empty.",
+   "start": 32.283,
+   "end": 35.2,
+   "duration": 2.917,
+   "words": 9
+  },
+  {
+   "sentence": "Unluckily, the three men inside never came home.",
+   "start": 35.2,
+   "end": 38.259,
+   "duration": 3.059,
+   "words": 8
+  },
+  {
+   "sentence": "Think of a pressure cooker whose one safety plug is also its only lid lock.",
+   "start": 38.259,
+   "end": 42.371,
+   "duration": 4.112,
+   "words": 15
+  },
+  {
+   "sentence": "Pull that plug too far, and the steam does the rest, all at once.",
+   "start": 42.371,
+   "end": 45.487,
+   "duration": 3.116,
+   "words": 14
+  },
+  {
+   "sentence": "Afterwards, designers made a hard rule: no single rod can ever do that again.",
+   "start": 45.487,
+   "end": 49.741,
+   "duration": 4.254,
+   "words": 14
+  },
+  {
+   "sentence": "The ruined reactor was buried in the desert it was meant to protect.",
+   "start": 49.741,
+   "end": 53.113,
+   "duration": 3.372,
+   "words": 13
+  },
+  {
+   "sentence": "And today, a quiet plaque remembers the three men who taught that lesson.",
+   "start": 53.113,
+   "end": 56.343,
+   "duration": 3.23,
+   "words": 13
+  }
+ ]
+}

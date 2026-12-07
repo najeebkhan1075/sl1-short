@@ -1,0 +1,66 @@
+{
+ "duration_s": 56.343,
+ "flash": [
+  99,
+  103
+ ],
+ "fps": 30,
+ "note": "1 hook lid/steam golden no people, 2 Idaho desert building, 3 Arctic radar inset, 4 three operators return, 5 control-rod cutaway brakes, 6 lift 4 vs 20 inches, 7 steam snap exterior no people, 8 empty desert luckily/unluckily golden, 9 pressure-cooker analogy, 10 hard rule rod locks, 11 buried mound + memorial plaque golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 99
+  },
+  {
+   "id": 2,
+   "a": 99,
+   "b": 260
+  },
+  {
+   "id": 3,
+   "a": 260,
+   "b": 391
+  },
+  {
+   "id": 4,
+   "a": 391,
+   "b": 523
+  },
+  {
+   "id": 5,
+   "a": 523,
+   "b": 742
+  },
+  {
+   "id": 6,
+   "a": 742,
+   "b": 864
+  },
+  {
+   "id": 7,
+   "a": 864,
+   "b": 968
+  },
+  {
+   "id": 8,
+   "a": 968,
+   "b": 1148
+  },
+  {
+   "id": 9,
+   "a": 1148,
+   "b": 1365
+  },
+  {
+   "id": 10,
+   "a": 1365,
+   "b": 1492
+  },
+  {
+   "id": 11,
+   "a": 1492,
+   "b": 1690
+  }
+ ]
+}
